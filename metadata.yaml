@@ -1,0 +1,6 @@
+name: astrbot_plugin_gf2_community
+display_name: 少前2社区自动签到助手
+desc: 《少女前线2：追放》官方社区（gf2-bbs.exiliumgf.com）自动签到、每日任务、积分商城兑换与定时推送插件，同时支持浏览器 Token 与账号密码双鉴权。
+version: "1.0.0"
+author: Custom
+astrbot_version: ">=3.5.0"

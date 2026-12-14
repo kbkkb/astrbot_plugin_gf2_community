@@ -1,0 +1,80 @@
+{
+  "auth_token": {
+    "description": "浏览器 Authorization Token（推荐，优先使用）",
+    "type": "string",
+    "default": "",
+    "hint": "登录 https://gf2-bbs.exiliumgf.com/ 后，按 F12 在 Console 执行 localStorage.getItem('key') 获取；留空或失效时会自动回退到下方账号密码登录"
+  },
+  "account": {
+    "description": "社区账号（手机号或邮箱，可选）",
+    "type": "string",
+    "default": "",
+    "hint": "用于未填写 Token 或 Token 过期时自动重新登录；自动识别手机号或邮箱"
+  },
+  "password": {
+    "description": "社区密码（可选，仅存本地）",
+    "type": "string",
+    "default": "",
+    "hint": "配合上方社区账号使用，采用与官网一致的 MD5 + AES-128-CBC 加密登录"
+  },
+  "encryption_key": {
+    "description": "官网登录加密密钥（高级选项）",
+    "type": "string",
+    "default": "a86a86^oH$04r6A1",
+    "hint": "默认与当前官网前端一致，通常无需修改；若未来官网更新前端密钥可在此直接替换"
+  },
+  "enable_daily_tasks": {
+    "description": "自动完成社区每日任务（浏览/点赞/分享官方帖）",
+    "type": "bool",
+    "default": true,
+    "hint": "按当日未完成任务次数自动互动官方板块帖子，攒取每日社区积分"
+  },
+  "enable_auto_exchange": {
+    "description": "每日任务后自动兑换积分商城资源",
+    "type": "bool",
+    "default": true,
+    "hint": "按下方商品 ID 顺序使用社区积分自动兑换游戏内道具"
+  },
+  "exchange_ids": {
+    "description": "自动兑换商品 ID 列表（按顺序优先兑换）",
+    "type": "string",
+    "default": "1,2,3,4,5",
+    "hint": "英文逗号分隔，如 1,2,3,4,5（常见：1=情报拼图, 2=萨狄斯金, 3=战场报告, 4=解析图纸, 5=基原信息核）；发送 /gf2 兑换 可查看实时 ID 列表"
+  },
+  "auto_exchange_limited": {
+    "description": "自动兑换限时/特殊商品",
+    "type": "bool",
+    "default": true,
+    "hint": "自动识别并兑换商城中 cycle 为 life（限时）的未兑完商品"
+  },
+  "show_exhausted_items": {
+    "description": "报告中显示已达兑换上限的商品",
+    "type": "bool",
+    "default": false,
+    "hint": "关闭时仅输出本次新兑换或失败的项目，避免消息过长"
+  },
+  "request_interval_sec": {
+    "description": "请求间隔秒数（防 429 限流）",
+    "type": "float",
+    "default": 0.8,
+    "hint": "每次帖子互动与商品兑换之间的延时，建议 0.5 ~ 1.5 秒"
+  },
+  "enable_schedule": {
+    "description": "开启每日定时自动执行",
+    "type": "bool",
+    "default": true,
+    "hint": "每天在下方指定北京时间自动执行签到、每日任务与积分兑换"
+  },
+  "schedule_time": {
+    "description": "每日定时执行时间（北京时间 HH:MM）",
+    "type": "string",
+    "default": "08:10",
+    "hint": "24 小时制格式，例如 08:10"
+  },
+  "push_umo": {
+    "description": "定时任务结果推送目标（unified_msg_origin）",
+    "type": "string",
+    "default": "",
+    "hint": "在目标群聊或私聊发送 /gf2 绑定推送 可自动写入；留空则仅执行并写入日志"
+  }
+}

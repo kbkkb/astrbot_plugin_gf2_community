@@ -1,0 +1,24 @@
+# Python 缓存与构建产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# 本地凭据与运行时配置（防止误提交 Token / 密码）
+.env
+.env.*
+*.local.json
+*_config.json
+*.log
+
+# IDE 与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
